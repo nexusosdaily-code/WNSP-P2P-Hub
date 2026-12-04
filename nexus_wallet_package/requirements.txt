@@ -5,7 +5,7 @@
 web3>=7.0.0
 eth-account>=0.13.0
 eth-keys>=0.7.0
-hexbytes>=1.0.0
+hexbytes>=2.0.0
 
 # Database
 sqlalchemy>=2.0.0
